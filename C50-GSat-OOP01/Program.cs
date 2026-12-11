@@ -1,4 +1,5 @@
-﻿using System.ComponentModel;
+﻿using C50_GSat_OOP01;
+using System.ComponentModel;
 using System.Security.Principal;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -6,6 +7,8 @@ class Program
 {
     static void Main(string[] args)
     {
+        #region Part1
+
         #region Question1
         //a) What happens when a DeliveryAddress variable is copied into another variable and the copy is modified?
 
@@ -35,5 +38,37 @@ class Program
         //3.  Adding validation inside property setter to prevent invalid values
 
         #endregion
+
+        #endregion
+
+        #region Part2
+
+        #region Question1
+        Console.Write("Enter City: ");
+        string city = Console.ReadLine()!;
+
+        Console.Write("Enter Street: ");
+        string street = Console.ReadLine()!;
+
+        Console.Write("Enter Building Number: ");
+        int buildingNumber = int.Parse(Console.ReadLine()!);
+
+        DeliveryAddress deliveryAddress1 = new DeliveryAddress(city,street,buildingNumber);
+
+        DeliveryAddress deliveryAddress2 = new DeliveryAddress();
+
+        deliveryAddress2 = deliveryAddress1;
+
+        deliveryAddress2.Street = "Abass Elakaad";
+        deliveryAddress2.BuildingNumber = 14;
+
+        deliveryAddress1.GetFullAddress();
+        deliveryAddress2.GetFullAddress();
+
+
+        #endregion
+
+        #endregion
+
     }
 }
