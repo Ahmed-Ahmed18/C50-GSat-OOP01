@@ -1,4 +1,8 @@
-﻿class Program
+﻿using System.ComponentModel;
+using System.Security.Principal;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+class Program
 {
     static void Main(string[] args)
     {
@@ -13,6 +17,23 @@
         // solution => Customer is a class,it is a Reference Type. When a variable is copied, both variables refer to the same object in memory.
 
         // modifying the object through one variable affects the object accessed by the other variable.
+        #endregion
+
+        #region Question2
+        // a) Identify at least three problems with this design from an encapsulation perspective.
+
+        // solution => 
+        // 1. Public Fields: All fields are public, any part of the program can access and modify directly
+        // 2. No Data Validation: The design allows invalid values, such as negative Weight or DeliveryFee
+        // 3. Poor Maintainability: Changing the internal implementation may affect other parts of the program 
+
+        // b) How can private fields and public properties improve this design?
+
+        // solution =>
+        //1.  Making fields private 
+        //2.  Using public properties or getter and setter to control access to data
+        //3.  Adding validation inside property setter to prevent invalid values
+
         #endregion
     }
 }
