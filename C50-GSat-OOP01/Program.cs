@@ -44,28 +44,49 @@ class Program
         #region Part2
 
         #region Question1
-        Console.Write("Enter City: ");
-        string city = Console.ReadLine()!;
 
-        Console.Write("Enter Street: ");
-        string street = Console.ReadLine()!;
+        //Console.Write("Enter City: ");
+        //string city = Console.ReadLine()!;
 
-        Console.Write("Enter Building Number: ");
-        int buildingNumber = int.Parse(Console.ReadLine()!);
+        //Console.Write("Enter Street: ");
+        //string street = Console.ReadLine()!;
 
-        DeliveryAddress deliveryAddress1 = new DeliveryAddress(city,street,buildingNumber);
+        //Console.Write("Enter Building Number: ");
+        //int buildingNumber = int.Parse(Console.ReadLine()!);
 
-        DeliveryAddress deliveryAddress2 = new DeliveryAddress();
+        //DeliveryAddress deliveryAddress1 = new DeliveryAddress(city,street,buildingNumber);
 
-        deliveryAddress2 = deliveryAddress1;
+        //DeliveryAddress deliveryAddress2 = new DeliveryAddress();
 
-        deliveryAddress2.Street = "Abass Elakaad";
-        deliveryAddress2.BuildingNumber = 14;
+        //deliveryAddress2 = deliveryAddress1;
 
-        deliveryAddress1.GetFullAddress();
-        deliveryAddress2.GetFullAddress();
+        //deliveryAddress2.Street = "Abass Elakaad";
+        //deliveryAddress2.BuildingNumber = 14;
+
+        //deliveryAddress1.GetFullAddress();
+        //deliveryAddress2.GetFullAddress();
 
 
+        #endregion
+
+        #region Question2(Ceate a Shipment struct)
+
+        Shipment sh1 = new Shipment
+        {
+            TrackingCode = "sh101",
+            Description = "electrical Tools",
+            Weight = 3,
+        };
+        Shipment sh2 = new Shipment
+        {
+            TrackingCode ="sh102" ,
+            Description = "Sport Tools",
+            Weight = 5,
+        };
+
+        sh1.PrintShipment();
+        Console.WriteLine("==========================================================");
+        sh2.PrintShipment();
         #endregion
 
         #endregion
